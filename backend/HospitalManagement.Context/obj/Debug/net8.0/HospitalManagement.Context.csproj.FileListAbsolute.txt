@@ -1,0 +1,12 @@
+C:\Wellness-Center\backend\HospitalManagement.Context\bin\Debug\net8.0\HospitalManagement.Context.deps.json
+C:\Wellness-Center\backend\HospitalManagement.Context\bin\Debug\net8.0\HospitalManagement.Context.dll
+C:\Wellness-Center\backend\HospitalManagement.Context\bin\Debug\net8.0\HospitalManagement.Context.pdb
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.csproj.AssemblyReference.cache
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.GeneratedMSBuildEditorConfig.editorconfig
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.AssemblyInfoInputs.cache
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.AssemblyInfo.cs
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.csproj.CoreCompileInputs.cache
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.dll
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\refint\HospitalManagement.Context.dll
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\HospitalManagement.Context.pdb
+C:\Wellness-Center\backend\HospitalManagement.Context\obj\Debug\net8.0\ref\HospitalManagement.Context.dll

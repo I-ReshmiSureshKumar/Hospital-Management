@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Wellness-Center\\backend\\Hospital-Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2476988-DC40-42EF-9642-C5A5FAA9AD35}|Hospital-Management.csproj|c:\\wellness-center\\backend\\hospital-management\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2476988-DC40-42EF-9642-C5A5FAA9AD35}|Hospital-Management.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084C6494-D903-49DA-9E41-8CBBC3DB358A}|..\\HospitalManagement.Context\\HospitalManagement.Context.csproj|c:\\wellness-center\\backend\\hospitalmanagement.context\\resultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Wellness-Center\\backend\\Hospital-Management\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Wellness-Center\\backend\\Hospital-Management\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T05:17:00.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultModel.cs",
+              "DocumentMoniker": "C:\\Wellness-Center\\backend\\HospitalManagement.Context\\ResultModel.cs",
+              "RelativeDocumentMoniker": "..\\HospitalManagement.Context\\ResultModel.cs",
+              "ToolTip": "C:\\Wellness-Center\\backend\\HospitalManagement.Context\\ResultModel.cs",
+              "RelativeToolTip": "..\\HospitalManagement.Context\\ResultModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T05:14:51.972Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
